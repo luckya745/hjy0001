@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>삼국 통일 역사 퀴즈</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <h1>삼국 통일 역사 퀴즈</h1>
+        <div id="quiz">
+            <div id="question-container">
+                <p id="question"></p>
+                <div id="options-container"></div>
+            </div>
+            <button id="next-button">다음 문제</button>
+            <div id="result" class="hidden">
+                <h2>퀴즈 결과</h2>
+                <p>총 <span id="total-questions"></span>문제 중 <span id="score"></span>문제를 맞히셨습니다!</p>
+                <button id="restart-button">다시 시작</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
